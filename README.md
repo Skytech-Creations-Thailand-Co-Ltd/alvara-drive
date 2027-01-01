@@ -10,6 +10,14 @@ Alvara Drive is a 4G vehicle monitor that sends timestamped readings to **TavinC
 
 **Development status** — A physical prototype has uploaded data over 4G, and authorised AI assistants have retrieved stored readings. The companion app is in beta. We are holding further road tests while we investigate intermittent USB disconnects on a test unit. The current hardware has yet to pass unattended power recovery tests.
 
+## Why did Truck 07’s fuel bill rise from $500 to $580?
+
+In this example, an authorised AI agent requests GPS and engine records from TavinDevices. The fleet supplies odometer readings and fuel receipts. Together they explain the $80 increase. Extra distance accounts for $50, higher fuel prices for $20 and five extra litres at April’s price for $10. Longer recorded idle time gives the dispatcher a reason to check loading delays. It does not establish driver fault.
+
+[![Watch the fleet case study in English](media/Fleet-en.jpg)](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-Fleet-en.mp4)
+
+**[Watch the fleet case study in English ↗](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-Fleet-en.mp4)** · 1:04 · 1080p
+
 ## What you can check
 
 | Question | How Alvara Drive helps | Current limits |

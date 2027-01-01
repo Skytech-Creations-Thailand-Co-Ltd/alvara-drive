@@ -10,6 +10,14 @@ Alvara Drive 是一款 4G 車載監測裝置，會將附有採樣時間的讀數
 
 **開發進度** — 實體樣板已透過 4G 上傳資料，獲授權的 AI 助手亦已成功讀取雲端記錄。配套 App 正在測試。目前有一台樣板的 USB 反覆斷線，車測暫停。恢復供電後能否在無人操作下穩定重啟，仍待驗證。
 
+## 07 號貨車的油費為甚麼由 $500 升至 $580？
+
+示例中，獲授權的 AI 助手向 TavinDevices 查詢 GPS 和引擎記錄，再比對車隊提供的里程表記錄及油單。額外里程佔 $50，油價上升佔 $20，另外多用的 5 公升按四月油價計算佔 $10。記錄顯示怠速時間增加，調度員可進一步核對裝卸區的等候時間，單憑這些數據無法判定司機責任。
+
+[![觀看繁體中文車隊案例](media/Fleet-zh.jpg)](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-Fleet-zh.mp4)
+
+**[觀看繁體中文車隊案例 ↗](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-Fleet-zh.mp4)** · 1:04 · 1080p
+
 ## 可以查看甚麼？
 
 | 想知道的事 | 使用方式 | 目前限制 |
