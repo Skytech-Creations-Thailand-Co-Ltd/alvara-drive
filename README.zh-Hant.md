@@ -4,6 +4,10 @@
 
 Alvara Drive 是一款 4G 車載監測裝置，會將附有採樣時間的讀數上傳至 **TavinConnects**。完成設定後，即使手機不在車內，裝置仍可透過流動網絡上報。你可以查看車輛最後通訊時間、過往 GPS 定位及相容藍牙配件的讀數。
 
+[![觀看 48 秒產品介紹](media/Cover-zh.jpg)](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-zh.mp4)
+
+**[觀看 48 秒產品介紹 ↗](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-zh.mp4)** · MP4 · 1080p
+
 **開發進度** — 實體樣板已透過 4G 上傳資料，獲授權的 AI 助手亦已成功讀取雲端記錄。配套 App 正在測試。目前有一台樣板的 USB 反覆斷線，車測暫停。恢復供電後能否在無人操作下穩定重啟，仍待驗證。
 
 ## 可以查看甚麼？

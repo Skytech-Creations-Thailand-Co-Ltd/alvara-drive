@@ -4,6 +4,10 @@
 
 Alvara Drive is a 4G vehicle monitor that sends timestamped readings to **TavinConnects**. Once set up, it can report while your phone is away from the car. You can check when the vehicle last connected, review available GPS records and see readings from compatible Bluetooth accessories.
 
+[![Watch the 48-second introduction](media/Cover-en.jpg)](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-en.mp4)
+
+**[Watch the 48-second introduction ↗](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-en.mp4)** · MP4 · 1080p
+
 **Development status** — A physical prototype has uploaded data over 4G, and authorised AI assistants have retrieved stored readings. The companion app is in beta. We are holding further road tests while we investigate intermittent USB disconnects on a test unit. The current hardware has yet to pass unattended power recovery tests.
 
 ## What you can check
