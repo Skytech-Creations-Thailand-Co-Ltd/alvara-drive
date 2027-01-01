@@ -4,9 +4,9 @@
 
 Alvara Drive is a 4G vehicle monitor that sends timestamped readings to **TavinConnects**. Once set up, it can report while your phone is away from the car. You can check when the vehicle last connected, review available GPS records and see readings from compatible Bluetooth accessories.
 
-[![Watch the 48-second introduction](media/Cover-en.jpg)](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-en.mp4)
+[![Watch the 48-second introduction](media/Cover-en.jpg)](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/be0a4ef1becb22a884e9bdebbe70360f050d9993/media/Alvara-Drive-en.mp4)
 
-**[Watch the 48-second introduction ↗](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-en.mp4)** · MP4 · 1080p
+**[Watch the 48-second introduction ↗](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/be0a4ef1becb22a884e9bdebbe70360f050d9993/media/Alvara-Drive-en.mp4)** · MP4 · 1080p
 
 **Development status** — A physical prototype has uploaded data over 4G, and authorised AI assistants have retrieved stored readings. The companion app is in beta. We are holding further road tests while we investigate intermittent USB disconnects on a test unit. The current hardware has yet to pass unattended power recovery tests.
 
@@ -14,9 +14,9 @@ Alvara Drive is a 4G vehicle monitor that sends timestamped readings to **TavinC
 
 In this example, an authorised AI agent requests GPS and engine records from TavinDevices. The fleet supplies odometer readings and fuel receipts. Together they explain the $80 increase. Extra distance accounts for $50, higher fuel prices for $20 and five extra litres at April’s price for $10. Longer recorded idle time gives the dispatcher a reason to check loading delays. It does not establish driver fault.
 
-[![Watch the fleet case study in English](media/Fleet-en.jpg)](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-Fleet-en.mp4)
+[![Watch the fleet case study in English](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/be0a4ef1becb22a884e9bdebbe70360f050d9993/media/Fleet-en.jpg)](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/be0a4ef1becb22a884e9bdebbe70360f050d9993/media/Alvara-Drive-Fleet-en.mp4)
 
-**[Watch the fleet case study in English ↗](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-Fleet-en.mp4)** · 1:04 · 1080p
+**[Watch the fleet case study in English ↗](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/be0a4ef1becb22a884e9bdebbe70360f050d9993/media/Alvara-Drive-Fleet-en.mp4)** · 1:04 · 1080p
 
 ## What you can check
 

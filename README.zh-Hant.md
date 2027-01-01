@@ -4,9 +4,9 @@
 
 Alvara Drive 是一款 4G 車載監測裝置，會將附有採樣時間的讀數上傳至 **TavinConnects**。完成設定後，即使手機不在車內，裝置仍可透過流動網絡上報。你可以查看車輛最後通訊時間、過往 GPS 定位及相容藍牙配件的讀數。
 
-[![觀看 48 秒產品介紹](media/Cover-zh.jpg)](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-zh.mp4)
+[![觀看 48 秒產品介紹](media/Cover-zh.jpg)](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/be0a4ef1becb22a884e9bdebbe70360f050d9993/media/Alvara-Drive-zh.mp4)
 
-**[觀看 48 秒產品介紹 ↗](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-zh.mp4)** · MP4 · 1080p
+**[觀看 48 秒產品介紹 ↗](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/be0a4ef1becb22a884e9bdebbe70360f050d9993/media/Alvara-Drive-zh.mp4)** · MP4 · 1080p
 
 **開發進度** — 實體樣板已透過 4G 上傳資料，獲授權的 AI 助手亦已成功讀取雲端記錄。配套 App 正在測試。目前有一台樣板的 USB 反覆斷線，車測暫停。恢復供電後能否在無人操作下穩定重啟，仍待驗證。
 
@@ -14,9 +14,9 @@ Alvara Drive 是一款 4G 車載監測裝置，會將附有採樣時間的讀數
 
 示例中，獲授權的 AI 助手向 TavinDevices 查詢 GPS 和引擎記錄，再比對車隊提供的里程表記錄及油單。額外里程佔 $50，油價上升佔 $20，另外多用的 5 公升按四月油價計算佔 $10。記錄顯示怠速時間增加，調度員可進一步核對裝卸區的等候時間，單憑這些數據無法判定司機責任。
 
-[![觀看繁體中文車隊案例](media/Fleet-zh.jpg)](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-Fleet-zh.mp4)
+[![觀看繁體中文車隊案例](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/be0a4ef1becb22a884e9bdebbe70360f050d9993/media/Fleet-zh.jpg)](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/be0a4ef1becb22a884e9bdebbe70360f050d9993/media/Alvara-Drive-Fleet-zh.mp4)
 
-**[觀看繁體中文車隊案例 ↗](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/main/media/Alvara-Drive-Fleet-zh.mp4)** · 1:04 · 1080p
+**[觀看繁體中文車隊案例 ↗](https://raw.githubusercontent.com/Skytech-Creations-Thailand-Co-Ltd/alvara-drive/be0a4ef1becb22a884e9bdebbe70360f050d9993/media/Alvara-Drive-Fleet-zh.mp4)** · 1:04 · 1080p
 
 ## 可以查看甚麼？
 
